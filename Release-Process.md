@@ -121,6 +121,20 @@ Follow the steps outputted by `zanata-nexus-staging-client`.
 
 The troubleshooting is similar to [Troubleshooting](#21-troubleshooting).
 
+### 8. Close and Release in oss.sonatype.org
+See [Release the deployment in sonatype.org](http://central.sonatype.org/pages/releasing-the-deployment.html) for detail explanation.
+
+1. Log in https://oss.sonatype.org/
+2. Click "Staging Repositories"
+3. Locate and Examine Your Staging Repository. Your staging repository should normally in **Open** State.
+   
+4. Close your repository by check your repository and click **close**, this step will take some time.
+5. After close successfully, click **release** to release.
+
+
+Please read [http://books.sonatype.com/nexus-book/reference/staging.html Build Promotion with the Nexus Staging Suite] in the book Repository Management with Nexus for more information about the Nexus Staging Maven Plugin.
+
+
 ## Release in Fedora
 _If you are doing server release, then you can stop here and back to server release steps._
 
