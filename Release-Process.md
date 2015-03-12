@@ -127,7 +127,6 @@ See [Release the deployment in sonatype.org](http://central.sonatype.org/pages/r
 1. Log in https://oss.sonatype.org/
 2. Click "Staging Repositories"
 3. Locate and Examine Your Staging Repository. Your staging repository should normally in **Open** State.
-   
 4. Close your repository by check your repository and click **close**, this step will take some time.
 5. After close successfully, click **release** to release.
 
