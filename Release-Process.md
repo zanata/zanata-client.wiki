@@ -95,14 +95,14 @@ Run:
 
     ${WORK_ROOT}/zanata-scripts/zanata-nexus-staging-api
 
-The troubleshooting is similar to [Troubleshooting](#Troubleshooting).
+The troubleshooting is similar to [Troubleshooting](#21-troubleshooting).
 
 ### 6. Release [zanata-common](https://github.com/zanata/zanata-common) (Optional)
 Run:
 
     ${WORK_ROOT}/zanata-scripts/zanata-nexus-staging-common
 
-The troubleshooting is similar to [Troubleshooting](#Troubleshooting).
+The troubleshooting is similar to [Troubleshooting](#21-troubleshooting).
 
 ### 7. Release [zanata-client](https://github.com/zanata/zanata-client) (Optional for server release)
 
@@ -116,7 +116,7 @@ Run:
 Note you need to upload the generated `bundle.jar` files to oss.sonatype.org manually.
 Follow the steps outputted by `zanata-nexus-staging-client`.
 
-The troubleshooting is similar to [Troubleshooting](#Troubleshooting).
+The troubleshooting is similar to [Troubleshooting](#21-troubleshooting).
 
 ## Release in Fedora
 _If you are doing server release, then you can stop here and back to server release steps._
