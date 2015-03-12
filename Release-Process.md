@@ -81,14 +81,14 @@ Run:
 
     ${WORK_ROOT}/zanata-scripts/zanata-nexus-staging-openprops
 
-The troubleshooting is similar to [Troubleshooting](#21-Troubleshooting).
+The troubleshooting is similar to [Troubleshooting](#21-troubleshooting).
 
 ### 4. Release [zanata-parent](https://github.com/zanata/zanata-parent)
 Run:
 
     ${WORK_ROOT}/zanata-scripts/zanata-nexus-staging-parent
 
-The troubleshooting is similar to [Troubleshooting](#Troubleshooting).
+The troubleshooting is similar to [Troubleshooting](#21-troubleshooting).
 
 ### 5. Release [zanata-api](https://github.com/zanata/zanata-api) (Optional)
 Run:
