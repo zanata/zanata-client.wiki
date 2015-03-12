@@ -131,7 +131,7 @@ See [Release the deployment in sonatype.org](http://central.sonatype.org/pages/r
 5. After close successfully, click **release** to release.
 
 
-Please read [http://books.sonatype.com/nexus-book/reference/staging.html Build Promotion with the Nexus Staging Suite] in the book Repository Management with Nexus for more information about the Nexus Staging Maven Plugin.
+Please read [Build Promotion with the Nexus Staging Suite](http://books.sonatype.com/nexus-book/reference/staging.html) in the book Repository Management with Nexus for more information about the Nexus Staging Maven Plugin.
 
 
 ## Release in Fedora
