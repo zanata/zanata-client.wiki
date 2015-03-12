@@ -1,5 +1,8 @@
 # Zanata Release Process for Client
 
+This page shows the release process of packages that required by zanata-client.
+Since zanata-server also requires most of the packages list here, so it is also an essential part of server release.
+
 ## Preparation
 If you are new to the release process, you need to do the following:
 
