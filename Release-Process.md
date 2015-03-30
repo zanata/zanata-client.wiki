@@ -67,7 +67,7 @@ They are in zanata-scripts, so run following:
     git checkout zanata-nexus-staging
     popd
 
-### 2. Release [Tennera]([https://github.com/zanata/tennera) (JGettxt) (Optional)
+### 2. Release [Tennera]([https://github.com/zanata/tennera) (Optional)
 Run:
 
     ${WORK_ROOT}/zanata-scripts/zanata-nexus-staging-tennera
@@ -79,35 +79,37 @@ If it failed after version tag is created, append option `-r` , i.e.
 
     ${WORK_ROOT}/zanata-scripts/zanata-nexus-staging-tennera -r
 
-### 3. Release [OpenProps]([https://github.com/zanata/openprops)(Optional)
+### 3. Release [JGettext]([https://github.com/zanata/jgettext) (Optional)
+
+### 4. Release [OpenProps]([https://github.com/zanata/openprops)(Optional)
 Run:
 
     ${WORK_ROOT}/zanata-scripts/zanata-nexus-staging-openprops
 
 The troubleshooting is similar to [Troubleshooting](#21-troubleshooting).
 
-### 4. Release [zanata-parent](https://github.com/zanata/zanata-parent)
+### 5. Release [zanata-parent](https://github.com/zanata/zanata-parent)
 Run:
 
     ${WORK_ROOT}/zanata-scripts/zanata-nexus-staging-parent
 
 The troubleshooting is similar to [Troubleshooting](#21-troubleshooting).
 
-### 5. Release [zanata-api](https://github.com/zanata/zanata-api) (Optional)
+### 6. Release [zanata-api](https://github.com/zanata/zanata-api) (Optional)
 Run:
 
     ${WORK_ROOT}/zanata-scripts/zanata-nexus-staging-api
 
 The troubleshooting is similar to [Troubleshooting](#21-troubleshooting).
 
-### 6. Release [zanata-common](https://github.com/zanata/zanata-common) (Optional)
+### 7. Release [zanata-common](https://github.com/zanata/zanata-common) (Optional)
 Run:
 
     ${WORK_ROOT}/zanata-scripts/zanata-nexus-staging-common
 
 The troubleshooting is similar to [Troubleshooting](#21-troubleshooting).
 
-### 7. Release [zanata-client](https://github.com/zanata/zanata-client) (Optional for server release)
+### 8. Release [zanata-client](https://github.com/zanata/zanata-client) (Optional for server release)
 
 _If you are doing server release and no new client release is required for that server release,
 then you can stop here and back to server release steps._
@@ -121,7 +123,7 @@ Follow the steps outputted by `zanata-nexus-staging-client`.
 
 The troubleshooting is similar to [Troubleshooting](#21-troubleshooting).
 
-### 8. Close and Release in oss.sonatype.org
+### 9. Close and Release in oss.sonatype.org
 See [Release the deployment in sonatype.org](http://central.sonatype.org/pages/releasing-the-deployment.html) for detail explanation.
 
 1. Log in https://oss.sonatype.org/
