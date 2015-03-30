@@ -51,7 +51,7 @@ We use environment variable `WORK_ROOT` to represent this directory.
 
     : ${WORK_ROOT:=${HOME}/tmp}
     export WORK_ROOT
-    mkdir -p ${WOR_ROOT}
+    mkdir -p ${WORK_ROOT}
 
 ### 1. Obtains/Update zanata-nexus-staging scripts 
 They are in zanata-scripts, so run following:
