@@ -114,6 +114,7 @@ The troubleshooting is similar to [Troubleshooting](#21-troubleshooting).
 _If you are doing server release and no new client release is required for that server release,
 then you can stop here and back to server release steps._
 
+_For Fedora user: install zanata-parent if you have not_
 Run:
 
     ${WORK_ROOT}/zanata-scripts/zanata-nexus-staging-client
@@ -121,7 +122,15 @@ Run:
 Note you need to upload the generated `bundle.jar` files to oss.sonatype.org manually.
 Follow the steps outputted by `zanata-nexus-staging-client`.
 
-The troubleshooting is similar to [Troubleshooting](#21-troubleshooting).
+#### 8.1 Trouble shooting
+1. If the new tag is pushed to github, then run
+
+    ### Skip release step
+    export SKIP_RELEASE_PLUGIN=1
+    ${WORK_ROOT}/zanata-scripts/zanata-nexus-staging-client
+
+2. otherwise, git reset to previous commit, fix it, and run `zanata-nexus-staging-client` again.
+
 
 ### 9. Close and Release in oss.sonatype.org
 See [Release the deployment in sonatype.org](http://central.sonatype.org/pages/releasing-the-deployment.html) for detail explanation.
